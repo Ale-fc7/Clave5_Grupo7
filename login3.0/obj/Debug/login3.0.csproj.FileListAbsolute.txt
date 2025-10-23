@@ -1,0 +1,10 @@
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\bin\Debug\login3.0.exe.config
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\bin\Debug\login3.0.exe
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\bin\Debug\login3.0.pdb
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3.0.csproj.AssemblyReference.cache
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3._0.Form1.resources
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3._0.Properties.Resources.resources
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3.0.csproj.GenerateResource.cache
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3.0.csproj.CoreCompileInputs.cache
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3.0.exe
+C:\Users\ferna\Desktop\PRN - 115\LAB02\login3.0\obj\Debug\login3.0.pdb
